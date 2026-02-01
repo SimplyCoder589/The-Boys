@@ -15,7 +15,7 @@ document.getElementById("registerForm").addEventListener("submit", function (e) 
     user_message: document.getElementById("user_message").value
   })
   .then(function () {
-    messageBox.textContent = "✅ Registration successful! Check your email.";
+    messageBox.textContent = "✅ Registration successful! this message go to Balaji.";
     messageBox.className = "success";
     document.getElementById("registerForm").reset();
   }, function () {
